@@ -36,30 +36,6 @@ It follows a layered architecture.
 - Add Course form
 - Add Student form with course dropdown
 
-## Project Structure
-backendtask/
-├── src/main/java/com/sciqus/backendtask
-│   ├── controller
-│   ├── service
-│   ├── repository
-│   ├── entity
-│   └── BackendtaskApplication.java
-│
-├── src/main/resources
-│   └── application.properties
-│
-├── frontend/
-│   ├── index.html        # Add Course
-│   ├── add-student.html  # Add Student
-│   ├── students.html     # View Students
-│   ├── script.js
-│   └── style.css
-│
-├── schema.sql
-├── README.md
-└── pom.xml
-
-
 ## Database Setup
 1. Create database `student_course_db`
 2. Run `schema.sql` to create tables
