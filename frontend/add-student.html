@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Student</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadCourses()">
+<div class="container">
+    <h2>Add Student</h2>
+<input type="text" id="name" placeholder="Student Name" required/>
+<input type="email" id="email" placeholder="Email" required/>
+<select id="courseSelect" required>
+  <option value="">Select Course</option>
+</select>
+<button onclick="addStudent()">Add Student</button>
+    <div class="nav">
+        <a href="index.html">Add Course</a>
+        <a href="students.html">View Students</a>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
